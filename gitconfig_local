@@ -9,7 +9,10 @@
 	manyFiles = true
 
 [maintenance]
-	repo = /root/xai
+	repo = ~/xai
+	repo = ~/everysphere
 
 [includeIf "gitdir:~/xai/"]
+	path = ~/.gitconfig_maintenance
+[includeIf "gitdir:~/everysphere/"]
 	path = ~/.gitconfig_maintenance
