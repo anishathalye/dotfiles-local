@@ -1,0 +1,13 @@
+{
+  "extends": [
+    "my-base"
+  ],
+  "meta": {
+    "name": "my-grok",
+  },
+  "filesystem": {
+    "allow": [
+      "~/.grok"
+    ]
+  }
+}

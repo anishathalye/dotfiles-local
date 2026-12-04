@@ -43,12 +43,16 @@ sandbox-copilot() {
 sandbox-opencode() {
     nono-sandbox my-opencode opencode -- "$@"
 }
+sandbox-agent() {
+    nono-sandbox my-grok agent -- "$@"
+}
 
 sandbox-guard() {
     echo "use \`sandbox-$1\` instead, or \`command $1\` for un-sandboxed $1" >&2; false
 }
 copilot() { sandbox-guard copilot; }
 opencode() { sandbox-guard opencode; }
+agent() { sandbox-guard agent; }
 
 # Make a 4GB (2048 * 4096M) RAM Disk
 ramdisk() {
