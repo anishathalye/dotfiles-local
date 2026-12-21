@@ -22,7 +22,7 @@ graph LR
     master([master]):::active
     mac([mac]):::active
     mac_mini([mac-mini]):::active
-    cursor([cursor]):::active
+    spacexsi([spacexsi]):::active
     handshake([handshake]):::inactive
     openai([openai]):::inactive
     linux([linux]):::active
@@ -50,7 +50,7 @@ graph LR
     master --> dropbox
 
     mac --> mac_mini
-    mac --> cursor
+    mac --> spacexsi
     mac --> handshake
     mac --> openai
 
