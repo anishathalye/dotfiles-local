@@ -16,3 +16,5 @@
 	path = ~/.gitconfig_maintenance
 [includeIf "gitdir:~/everysphere/"]
 	path = ~/.gitconfig_maintenance
+[includeIf "gitdir:~/spacexsi-ml/"]
+	path = ~/.gitconfig_maintenance
