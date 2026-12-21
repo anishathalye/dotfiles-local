@@ -33,3 +33,5 @@
 	path = ~/.gitconfig_maintenance
 [includeIf "gitdir:~/Documents/Anish/src/xai/"]
 	path = ~/.gitconfig_maintenance
+[includeIf "gitdir:~/Documents/Anish/src/spacexsi-ml/"]
+	path = ~/.gitconfig_maintenance
