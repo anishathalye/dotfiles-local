@@ -8,6 +8,7 @@
   "filesystem": {
     "allow": [
       "~/.grok",
+      "~/.cursor",
       "~/Library/Application Support/Cursor/AgentStores"
     ]
   }
