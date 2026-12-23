@@ -5,6 +5,13 @@
   "meta": {
     "name": "my-grok",
   },
+  "groups": {
+    "include": [
+      { "name": "user_caches_macos", "when": "macos" },
+      "git_config",
+      "unlink_protection"
+    ]
+  },
   "filesystem": {
     "allow": [
       "~/.grok",
