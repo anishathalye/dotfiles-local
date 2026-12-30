@@ -11,6 +11,7 @@
 [maintenance]
 	repo = ~/xai
 	repo = ~/everysphere
+	repo = ~/spacexsi-ml
 
 [includeIf "gitdir:~/xai/"]
 	path = ~/.gitconfig_maintenance
